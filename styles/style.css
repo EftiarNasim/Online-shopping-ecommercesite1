@@ -1,0 +1,565 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header-nav-name{
+    color:rgba(37, 43, 66, 1);
+    font-weight: 700;
+    font-size: 24px;
+    font-family: montserrat;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+}
+.nav-btns{
+    color:rgba(115, 115, 115, 1) ;
+    font-weight: 700;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+
+}
+.nav-btn2{
+   color: rgba(35, 166, 240, 1);
+    font-weight: 700;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px 0px 30px;
+    width: 1437px;
+    height: 58px;
+    top: 70px;
+    background-color: #fff;
+    width: auto;
+    
+
+}
+.nav-btns > ul > li{
+    display: inline;
+    margin-right: 20px;
+    list-style: none;
+}
+.nav-btn > a {
+    text-decoration: none;
+
+}
+.nav-btn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color:rgba(115, 115, 115, 1);
+
+}
+.nav-btn > a:hover{
+    color: rgb(58, 11, 228);
+    border: 2px solid rgb(58, 11, 228);
+}
+.nav-btns2 > ul > li{
+    display: inline;
+    margin-right: 20px;
+    list-style: none;
+}
+.nav-btn2 > a {
+    text-decoration: none;
+
+}
+.nav-btn2{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.nav-btn2 > a:hover{
+    color: rgb(58, 11, 228);
+    border: 4px solid rgb(58, 11, 228);
+}
+.season{
+    font-weight: 700;
+    font-size: 16px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    color:rgba(255, 255, 255, 1);
+
+}
+.hero-title{
+    font-weight: 700;
+    font-size: 58px;
+    font-family: montserrat;
+    line-height: 80px;
+    letter-spacing: 0.2px;
+    color:rgba(255, 255, 255, 1);
+    margin-top: 30px;
+}
+.hero-description{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: montserrat;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    color:rgba(250, 250, 250, 1);
+    margin-top: 30px;
+}
+.shop-now-btn{
+    border-radius: 5px;
+    background-color: seagreen;
+    padding: 15px 40px 15px 40px;
+    color: white;
+    width: 221px;
+    height: 62px;
+    font-weight: 700;
+    font-size: 24px;
+    font-family: montserrat;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-top: 30px;
+
+}
+.hero-banner{
+    width: 1044px;
+    height: 427px;
+    top: 48px;
+    padding-top: 248px;
+    padding-bottom: 48px;
+    padding-left: 197.5px;
+    gap: 30px;
+}
+#hero{
+    background-image: url('../assets/96c86912d491d421800e62998b9af7c838cc25d1.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    height: 800px;
+}
+.editor-pic-title{
+    color: rgba(37, 43, 66, 1);
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    margin-bottom: 30px;
+}
+.editor-pic-description{
+    color: rgba(115, 115, 115, 1);
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    margin-bottom: 30px;
+}
+.editor-pic-content{
+    width: 607px;
+    height: 62px;
+    gap: 30px;
+    text-align: center;
+    padding: 0px 221.5px 0px 221.5px;
+    margin-bottom: 50px;
+
+}
+.editor-pic{
+    width: auto;
+    height: 770px;
+    margin: 5px 150px 0px 320px;
+    padding: 80px 0px 80px 80px;
+    /* padding: 50px 120px auto; */
+}
+.child-imgs{
+    width: 240px;
+    height: 500px;
+    gap: 36px;
+}
+.child-img{
+    width: 240px;
+    height: 242px;
+  
+}
+.men{
+    width: 509px;
+    height: 500px;
+    left: 1px;
+    color: rgba(33, 33, 33, 0.25);
+}
+.women{
+    width: 239px;
+    height: 500px;
+    left: 1px;
+    background-color: rgba(33, 33, 33, 0.25);
+}
+.editor-pic-images{
+    display: flex;
+    gap: 30px;
+}
+.products-featured{
+    width: auto;
+    height: 1652px;
+    padding: 80px  0px 80px 0px;
+    gap: 80px;
+}
+.product-caption{
+    width: auto;
+    height: 102px;
+    gap: 10px;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.product-heading{
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    color: rgba(115, 115, 115, 1);
+    align-items: center;
+}
+.product-title{
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    color: rgba(37, 43, 66, 1);
+    align-items: center;
+}
+.product-paragraph{
+    color: rgba(115, 115, 115, 1);
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    align-items: center;
+}
+.product-item-image{
+    width: 239px;
+    height: 427px;
+}
+.product-list{
+    /* width: 1049px; */
+    width: auto;
+    height: 615px;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+    padding: 0px 20px 0px 0px;
+}
+.product-item{
+    width: 238px;
+    height: 615px;
+    margin: 30px 30px 30px 30px;
+    padding: 30px 30px 30px 30px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+.product-item-details{
+    width: 239px;
+    height: 188px;
+    gap: 10px;
+    padding: 25px 25px 35px 25px;
+    text-align: center;
+    margin-top: 10px;
+}
+.product-item-title{
+   color: rgba(37, 43, 66, 1);
+   font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    align-items: center;
+}
+.product-item-dept{
+    color: rgba(115, 115, 115, 1);
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    align-items: center;
+}
+.product-item-price{
+    color: rgba(189, 189, 189, 1);
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    align-items: center;
+}
+.product-item-price2{
+    color: rgba(35, 133, 109, 1);
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    align-items: center;
+}
+.product-item-details > span{
+    display: inline-block;
+}
+.second-bnr-heading{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: montserrat;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    color:rgba(255, 255, 255, 1);
+    margin-bottom: 5%;
+}
+.second-bnr-title{
+    font-weight: 700;
+    font-size: 58px;
+    font-family: montserrat;
+    line-height: 80px;
+    letter-spacing: 0.2px;
+    color:rgba(255, 255, 255, 1);
+    margin-bottom: 5%;
+}
+.second-bnr-paragraph{
+    font-weight: 400;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    color:rgba(250, 250, 250, 1);
+    gap: 30px;
+    margin-bottom: 5%;
+}
+.s2{
+     font-weight: 700;
+    font-size: 24px;
+    font-family: montserrat;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    color:rgba(250, 250, 250, 1);
+}
+.l-btn{
+    border-radius: 5px;
+    background-color: seagreen;
+    padding: 15px 40px 15px 40px;
+    color: white;
+    width: 184px;
+    height: 52px;
+    font-weight: 700;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    gap: 10px;
+}
+.l{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.second-bnr-image{
+    width: 443px;
+    height: 685px;
+}
+.second-bnr{
+    /* width: 1540px; */
+    width: auto;
+    height: 690px;
+    background-color: rgba(35, 133, 109, 1);
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 150px 0 150px;
+}
+.second-bnr-text{
+    width: 707px;
+    height: 311px;
+    gap: 30px;
+    padding: 250px 0px 50px 200px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.four-btn{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0.2px;
+    align-items: center;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(35, 133, 109, 1);
+    width: 156px;
+    height: 52px;
+    border-radius: 5px;
+    padding: 15px 40px 15px 40px;
+    gap: 10px;
+}
+.four-btn2{
+    font-family: Montserrat;
+    color: rgba(45, 192, 113, 1);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0.2px;
+    align-items: center;
+    width: 173px;
+    height: 52px;
+    border-radius: 5px;
+    border: 1px solid rgba(45, 192, 113, 1);
+    padding: 15px 40px 15px 40px;
+    gap: 10px;
+}
+.four-description{
+    color: rgba(115, 115, 115, 1);
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    margin-bottom: 30px;
+}
+.four-subtitle{
+    color: rgba(37, 43, 66, 1);
+    font-family: Montserrat;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50px;
+    letter-spacing: 0.2px;
+    margin-bottom: 30px;
+}
+.four-title{
+    color: rgba(189, 189, 189, 1);
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    margin-bottom: 30px;
+}
+.four-image{
+    width: 725px;
+    height: 774px;
+    top: -211px;
+    left: -137px;
+}
+.four{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.f-nav-links > ul > li > a{
+    text-decoration: none;
+}
+.f-nav-links > ul > li{
+    display: inline;
+    margin-right: 20px;
+    list-style: none;
+}
+.f-nav-name{
+    color: rgba(37, 43, 66, 1);
+    font-weight: 700;
+    font-size: 24px;
+    font-family: montserrat;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    width: 187px;
+    height: 58px;
+}
+.foot > nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1050px;
+    height: 138px;
+    left: 195px;
+    padding: 40px 0px 40px 0px;
+    margin-left: 250px;
+    gap: 577.5px; 
+    /* background-color: rgba(250, 250, 250, 1); */
+}
+.f-info > ul > li > a {
+    text-decoration: none;
+    color: rgba(115, 115, 115, 1);
+    font-weight: 700;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+}
+.f-info-title{
+    color: rgba(37, 43, 66, 1);
+    font-weight: 700;
+    font-size: 16px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    margin-bottom: 5px;
+}
+.f-info > ul > li{
+    list-style: none;
+}
+.f-info{
+    width: 148px;
+    height: 170px;
+}
+.a{
+    color: rgba(37, 43, 66, 1);
+    font-weight: 700;
+    font-size: 16px;
+    font-family: montserrat;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    margin-bottom: 5px;
+}
+.subscribe-btn{
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: montserrat;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+    align-items: center;
+    background-color: rgba(35, 166, 240, 1);
+    width: 117px;
+    height: 58px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: 1px solid rgba(35, 166, 240, 1);
+}
+.k > form >input {
+    width: 321px;
+    height: 58px;
+    border-radius: 5px;
+    color: rgba(249, 249, 249, 1);
+    border-color: 1px solid rgba(230, 230, 230, 1);
+}
+.o{
+   font-family: Montserrat;
+    font-size: 12px; 
+    line-height: 28px;
+    letter-spacing: 0.2px;
+    width: 155px;
+    height: 28px;
+    top: 59px;
+    left: 2px;
+    color: rgba(115, 115, 115, 1);
+}
+.f-info-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    padding: 0px 100px 0px 100px;
+}
+.subscribe-form{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0px;
+}
